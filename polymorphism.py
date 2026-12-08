@@ -28,5 +28,5 @@ sms=SMSNotification("9876543210","Hi hello")
 
 notificationss = [email,sms]
 
-for i in notificationss:
-    i.send_notification()
+for a in notificationss:
+    a.send_notification()
